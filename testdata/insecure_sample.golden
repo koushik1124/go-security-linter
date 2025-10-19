@@ -1,0 +1,2 @@
+[Hardcoded Secret] insecure_sample.go:7:1 - Variable 'passwords' assigned a hardcoded secret
+[Cmd Injection] insecure_sample.go:10:2 - Potential command injection risk detected via exec.Command
